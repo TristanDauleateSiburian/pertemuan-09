@@ -1,0 +1,7 @@
+<phpunit bootstrap="src/Lab09.php" colors="false" cacheResult="false">
+    <testsuites>
+        <testsuite name="Pertemuan 9">
+            <directory>tests</directory>
+        </testsuite>
+    </testsuites>
+</phpunit>
